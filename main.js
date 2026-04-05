@@ -1,0 +1,1 @@
+document.getElementById("root").innerHTML = "<h1>MMS Billing Running 🚀</h1>";
